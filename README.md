@@ -1,9 +1,5 @@
 # DB_Prac
 
-## Description
-
-This repository is used for uploading SQL and PL/SQL files created for database design using Oracle APEX. The scripts can include table definitions, constraints, relationships, sequences, procedures, functions, triggers, and other database objects.
-
 ## SQL and PL/SQL: what is the difference?
 
 | SQL | PL/SQL |
@@ -86,10 +82,6 @@ WHERE department_id IN (
 );
 ```
 
-- Scalar subquery: returns a single value; in Oracle it must return at most one row.
-- Multi-row subquery: commonly used with `IN`, `ANY`, or `ALL`.
-- Correlated subquery: refers to a row from the outer query and is evaluated in that context.
-- `EXISTS` checks whether a subquery returns any rows.
 
 ## Constraints
 
@@ -101,7 +93,6 @@ Constraints enforce data rules and help preserve integrity. Define them in `CREA
 - `FOREIGN KEY`: requires a value to match a referenced key (or be null, unless separately prohibited); protects relationships between tables.
 - `CHECK`: requires a condition to be true for each row.
 
-Example: `CONSTRAINT fk_emp_dept FOREIGN KEY (department_id) REFERENCES departments(department_id)`.
 
 ## PL/SQL basics
 
@@ -119,11 +110,6 @@ EXCEPTION
 END;
 /
 ```
-
-- `DECLARE` defines local variables and cursors (optional).
-- `BEGIN ... END` contains executable statements (required).
-- `EXCEPTION` handles errors (optional).
-- `/` is a SQL*Plus/SQLcl script delimiter that executes the completed block; it is not part of PL/SQL syntax itself.
 
 ### Procedures, functions, and triggers
 
