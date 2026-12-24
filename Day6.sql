@@ -1,4 +1,3 @@
-
 create or replace view emp_salary_view
 as
     select id,fname,salary from emp;
@@ -14,6 +13,5 @@ begin
     select avg(salary) into avg_sal from emp where dept=did;
     return avg_sal;
 end;
-
 
 select get_avg_sal(2) from emp;
