@@ -1,9 +1,11 @@
+-- Views
 create or replace view emp_salary_view
 as
     select id,fname,salary from emp;
 
 select * from emp_salary_view;
 
+-- User Defined Function
 create or replace function get_avg_sal(did int)
 return number
 is
