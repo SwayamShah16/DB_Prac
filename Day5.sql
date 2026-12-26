@@ -1,8 +1,9 @@
-
+-- Subquery
 select * from emp where dept=(select did from dept where dname='Sales');
 
 select fname from emp where salary=(select max(salary) from emp);
 
+-- Trigger
 create table backup(id int primary key,name varchar2(30),salary decimal);
 
 create or replace trigger backup_emp
