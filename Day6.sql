@@ -17,3 +17,15 @@ begin
 end;
 
 select get_avg_sal(2) from emp;
+
+
+craete or replace function sqr(num int)
+return number
+is
+    sqr number;
+begin
+    sqr = num * num;
+    return sqr;
+end;
+
+select sqr(5) from dual; 
